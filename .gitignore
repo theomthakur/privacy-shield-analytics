@@ -17,3 +17,5 @@
 /.env
 /.env.*
 coverage/
+.rspec_status
+config/master.key

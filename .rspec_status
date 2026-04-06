@@ -1,5 +1,0 @@
-example_id                                                           | status | run_time        |
--------------------------------------------------------------------- | ------ | --------------- |
-./spec/requests/analytics/pipeline_spec.rb[1:1]                      | passed | 0.09061 seconds |
-./spec/services/privacy_analytics/delete_subject_data_spec.rb[1:1:1] | passed | 0.01341 seconds |
-./spec/services/privacy_analytics/ingest_event_spec.rb[1:1:1]        | passed | 0.00289 seconds |
